@@ -1,0 +1,2 @@
+-- Safe optional sample data is created by the administrator through the UI.
+-- The db:init command creates only the administrator account and never inserts demo workers.
